@@ -1,0 +1,19 @@
+# Kredensial
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# File sementara
+*.log
+rag_index/checkpoint.npz
+rag_index/*.tmp.npz
+
+# Pengaturan editor
+.vscode/
+.github/
